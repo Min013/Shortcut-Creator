@@ -1,1 +1,1 @@
-# ShortcutCreator
+# Shortcut-Creator
